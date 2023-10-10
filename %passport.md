@@ -53,7 +53,17 @@ but currently the only necessary ones are `%name-record-set` `%key-add` `%key-re
 an sample passport record coming back from the `/our-passport.json` scry
 ```json
 {
-    "nfts": [],
+    "nfts": [
+        {
+            "token-standard": "ERC721",
+            "name": "Bored Ape Nike Club",
+            "contract-address": "0x000386E3F7559d9B6a2F5c46B4aD1A9587D59Dc3",
+            "token-id": "1",
+            "image-url": "https://i.seadn.io/gae/yJ9DgXqjRwgdCkrQmHj7krCbixM8fPVAyYJWJ5NHXap1L0c3QL5MPvrNT0QDINIStGOK857lOvab8MpNQS9X4pkHPktmhVmN82qoVw?w=500&auto=format",
+            "chain-id": "eth-mainnet",
+            "owned-by": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+        }
+    ],
     "cover": null,
     "discoverable": true,
     "contact": {
@@ -63,7 +73,7 @@ an sample passport record coming back from the `/our-passport.json` scry
         },
         "bio": "Just another test moon",
         "ship": "~ribfer-dozset-tolwer-mogmer",
-        "display-name": "Polygon duck",
+        "display-name": "Paul",
         "color": "#B17BD7"
     },
     "user-status": "online",
@@ -75,13 +85,11 @@ an sample passport record coming back from the `/our-passport.json` scry
             },
             "address-to-entity": {
                 "0xB983B84AD18A92448727647Ff98EC95Fd2201C9A": "passport_root",
-                "0x9b3D8208357155c9962EcE54C124C26ca907c3fE": "passport_root",
-                "0x2869176b453C675fB78f120AcF2BFa6FA816b0A5": "passport_root"
+                "0x9b3D8208357155c9962EcE54C124C26ca907c3fE": "passport_root"
             },
             "address-to-nonce": {
                 "0xB983B84AD18A92448727647Ff98EC95Fd2201C9A": 0,
-                "0x9b3D8208357155c9962EcE54C124C26ca907c3fE": 2,
-                "0x2869176b453C675fB78f120AcF2BFa6FA816b0A5": 0
+                "0x9b3D8208357155c9962EcE54C124C26ca907c3fE": 3
             },
             "chain-owner-entities": [
                 "passport_root"
@@ -89,7 +97,6 @@ an sample passport record coming back from the `/our-passport.json` scry
             "entity-to-addresses": {
                 "passport_root": [
                     "0x9b3D8208357155c9962EcE54C124C26ca907c3fE",
-                    "0x2869176b453C675fB78f120AcF2BFa6FA816b0A5",
                     "0xB983B84AD18A92448727647Ff98EC95Fd2201C9A"
                 ]
             }
@@ -139,17 +146,6 @@ an sample passport record coming back from the `/our-passport.json` scry
         },
         {
             "crypto-signature": {
-                "signature-of-hash": "0xba7f289e39a6cd6ab23bccae63978334316098d3419577fbfc8bf563a3c7d71b2ad60d83156657eae1ef74ab82f3b2caa6c3b8e70a05e45fa6469dacc0ffc7021b",
-                "data": "{\"link-metadata\":{\"from-entity\":\"passport_root\",\"signing-address\":\"0x9b3D8208357155c9962EcE54C124C26ca907c3fE\",\"value\":1,\"link-id\":\"KEY_ADD\",\"epoch-block-number\":0,\"previous-epoch-nonce\":0,\"previous-epoch-hash\":\"0x00000000000000000000000000000000\",\"nonce\":0,\"previous-link-hash\":\"0x00000000000000000000000000000000\",\"data-block-number\":0,\"timestamp\":1696956121818},\"link-data\":{\"address\":\"0x2869176b453C675fB78f120AcF2BFa6FA816b0A5\",\"address-type\":\"metamask\",\"entity-name\":\"passport_root\"}}",
-                "hash": "0x9fdfe548ffd5d3512860491d0658f1e3bd8fea25594f7a329fb429f1ebdca3d2",
-                "pubkey": "0x04895002135c9fd32d766daa76bf0e53e7b1c310cd35ca7443e986ee3a87a152cfefd1202406534faf4ed71990de8b955c8d130b96109e9bf7f92882f5dfdad5c4"
-            },
-            "address": "0x2869176b453C675fB78f120AcF2BFa6FA816b0A5",
-            "wallet": "metamask",
-            "pubkey": ""
-        },
-        {
-            "crypto-signature": {
                 "signature-of-hash": "0x999fcb1da0e56f1ac0d6a26db510697231d68ebcabe9b85f1846c4c859c0b97505fa240a0c37d0627780dd4df9591900df6b68038c351e281d5e64849901b5f11b",
                 "data": "{\"link-metadata\":{\"from-entity\":\"passport_root\",\"signing-address\":\"0x9b3D8208357155c9962EcE54C124C26ca907c3fE\",\"value\":1,\"link-id\":\"SIGNED_KEY_ADD\",\"epoch-block-number\":0,\"previous-epoch-nonce\":0,\"previous-epoch-hash\":\"0x00000000000000000000000000000000\",\"data-block-number\":1,\"nonce\":1,\"previous-link-hash\":\"0x9fdfe548ffd5d3512860491d0658f1e3bd8fea25594f7a329fb429f1ebdca3d2\",\"timestamp\":1696956121821},\"link-data\":{\"address\":\"0xB983B84AD18A92448727647Ff98EC95Fd2201C9A\",\"address-type\":\"metamask\",\"entity-name\":\"passport_root\",\"address-signature\":\"0x1fcfa16264d640480517e164c7254a584f84cebcac572627578b9e868b56800e2b8fa2124765ace4c1284a6c6020f4d0451887892488a069a83e09fe0a25abaa1c\"}}",
                 "hash": "0xb343610b36b9a03ce6dc5bd4f6f3c584858841be8f8c2f2b7f2563f4d1885cc8",
@@ -179,6 +175,24 @@ an sample passport record coming back from the `/our-passport.json` scry
             "link-type": "SIGNED_KEY_ADD",
             "data": "{\"link-metadata\":{\"from-entity\":\"passport_root\",\"signing-address\":\"0x9b3D8208357155c9962EcE54C124C26ca907c3fE\",\"value\":1,\"link-id\":\"SIGNED_KEY_ADD\",\"epoch-block-number\":0,\"previous-epoch-nonce\":0,\"previous-epoch-hash\":\"0x00000000000000000000000000000000\",\"data-block-number\":1,\"nonce\":1,\"previous-link-hash\":\"0x9fdfe548ffd5d3512860491d0658f1e3bd8fea25594f7a329fb429f1ebdca3d2\",\"timestamp\":1696956121821},\"link-data\":{\"address\":\"0xB983B84AD18A92448727647Ff98EC95Fd2201C9A\",\"address-type\":\"metamask\",\"entity-name\":\"passport_root\",\"address-signature\":\"0x1fcfa16264d640480517e164c7254a584f84cebcac572627578b9e868b56800e2b8fa2124765ace4c1284a6c6020f4d0451887892488a069a83e09fe0a25abaa1c\"}}",
             "hash": "0xb343610b36b9a03ce6dc5bd4f6f3c584858841be8f8c2f2b7f2563f4d1885cc8"
+        },
+        {
+            "signature-of-hash": "0x8ee53925542b80b538d0d1d22ddaa7024ab002ab0a58ffed1816119200e5384c1de512fc6e6bb4f2fb7b2e1510ffb56b8ed102f22608b9d0e3aaa2d305b1e4281b",
+            "link-type": "NAME_RECORD_SET",
+            "data": "{\"link-metadata\":{\"from-entity\":\"passport_root\",\"signing-address\":\"0x2869176b453C675fB78f120AcF2BFa6FA816b0A5\",\"value\":1,\"link-id\":\"NAME_RECORD_SET\",\"epoch-block-number\":0,\"previous-epoch-nonce\":0,\"previous-epoch-hash\":\"0x00000000000000000000000000000000\",\"data-block-number\":2,\"nonce\":2,\"previous-link-hash\":\"0xb343610b36b9a03ce6dc5bd4f6f3c584858841be8f8c2f2b7f2563f4d1885cc8\",\"timestamp\":1696956121824},\"link-data\":{\"name\":\"display-name\",\"record\":\"Paul\"}}",
+            "hash": "0x67c06d2f48fbf74d899126150cf3651037ae2cb5a3a6eee660380bed83a473c0"
+        },
+        {
+            "signature-of-hash": "0x021383b4b2bc140d13f6c21f8a25f1e447e4a631d35b70e8795d4497dbb830ce68ffb5a300adba8d50d6d2b53392e4dfec5f30b70a865b00a59e063ed7044e4c1b",
+            "link-type": "NAME_RECORD_SET",
+            "data": "{\"link-metadata\":{\"from-entity\":\"passport_root\",\"signing-address\":\"0x9b3D8208357155c9962EcE54C124C26ca907c3fE\",\"value\":1,\"link-id\":\"NAME_RECORD_SET\",\"epoch-block-number\":0,\"previous-epoch-nonce\":0,\"previous-epoch-hash\":\"0x00000000000000000000000000000000\",\"data-block-number\":3,\"nonce\":3,\"previous-link-hash\":\"0x67c06d2f48fbf74d899126150cf3651037ae2cb5a3a6eee660380bed83a473c0\",\"timestamp\":1696956121826},\"link-data\":{\"name\":\"nfts\",\"record\":\"[{\\\"chain-id\\\":\\\"eth-mainnet\\\",\\\"token-id\\\":\\\"1\\\",\\\"contract-address\\\":\\\"0x000386E3F7559d9B6a2F5c46B4aD1A9587D59Dc3\\\",\\\"name\\\":\\\"Bored Ape Nike Club\\\",\\\"image-url\\\":\\\"https://i.seadn.io/gae/yJ9DgXqjRwgdCkrQmHj7krCbixM8fPVAyYJWJ5NHXap1L0c3QL5MPvrNT0QDINIStGOK857lOvab8MpNQS9X4pkHPktmhVmN82qoVw?w=500&auto=format\\\",\\\"owned-by\\\":\\\"0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045\\\",\\\"token-standard\\\":\\\"ERC721\\\"}]\"}}",
+            "hash": "0x0a49aa9d1cddd188603e1fcca4c66b07446805e6c8cd6a1e73057bcdf42fbd3a"
+        },
+        {
+            "signature-of-hash": "0xcf988407c6097fd745f84c00644aa47c1fbbbf5cb0368ff5963489ec634ab8374ad95152e7e59d735fc0c93a0d85c37cb4104f305be1e295d20625a1270588e51b",
+            "link-type": "KEY_REMOVE",
+            "data": "{\"link-metadata\":{\"from-entity\":\"passport_root\",\"signing-address\":\"0x9b3D8208357155c9962EcE54C124C26ca907c3fE\",\"value\":1,\"link-id\":\"KEY_REMOVE\",\"epoch-block-number\":0,\"previous-epoch-nonce\":0,\"previous-epoch-hash\":\"0x00000000000000000000000000000000\",\"data-block-number\":4,\"nonce\":4,\"previous-link-hash\":\"0x0a49aa9d1cddd188603e1fcca4c66b07446805e6c8cd6a1e73057bcdf42fbd3a\",\"timestamp\":1696956121835},\"link-data\":{\"address\":\"0x2869176b453C675fB78f120AcF2BFa6FA816b0A5\"}}",
+            "hash": "0x08860471ad00cb98cc867bda97c49f9877998801812b8bf27edefa297c27bfae"
         }
     ]
 }
