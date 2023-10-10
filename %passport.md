@@ -4,7 +4,19 @@ Passport is a system of chained-signatures which allows a set of wallet addresse
 
 The `%passport` agent also handles contacts and friends.
 
-Friends are just a representation of the relationship between two ships, `?(%pending-outgoing %pending-incoming %friend %rejected)`.
+Friends are just a representation of the relationship between two ships:
+```hoon
++$  friend
+  $:  =ship
+      ::pending-outgoing = WE asked `ship` to be friend
+      ::pending-incoming = `ship` asked US to be friend
+      ::friend = pending `ship` accepted to be friend
+      ::rejected = pending `ship` rejected to be friend
+      status=?(%pending-outgoing %pending-incoming %friend %rejected)
+      pinned=?
+      mtd=(map @t @t)
+  ==
+```
 
 Contacts are a miniature, unverified snapshot of some of a ship's passport information, for the sake of quick ui rendering and richer ship-search.
 ```hoon
